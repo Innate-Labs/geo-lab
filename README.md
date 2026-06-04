@@ -52,7 +52,7 @@
 ## 🎬 产品截图
 
 <div align="center">
-  <img src="./screenshots/home.png" alt="GEO Lab 首页" width="100%" />
+  <img src="./screenshots/home.jpg" alt="GEO Lab 首页" width="100%" />
   <br/>
   <sub><b>面向中国市场的生成式引擎优化平台 (GEO)</b></sub>
 </div>
