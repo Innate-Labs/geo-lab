@@ -47,6 +47,18 @@
 
 这是一套让你的内容"**被 AI 看见、被用户找到**"的全链路解决方案。
 
+
+
+<br/>
+
+## 🎬 产品截图
+
+<div align="center">
+  <img src="./screenshots/home.png" alt="GEO Lab 首页" width="100%" />
+  <br/>
+  <sub><b>面向中国市场的生成式引擎优化平台 (GEO)</b></sub>
+</div>
+
 <br/>
 
 ## 🪐 立即体验
